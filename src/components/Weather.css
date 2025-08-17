@@ -1,0 +1,39 @@
+/* Add these new styles to your existing Weather.css */
+.search-icons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.location-icon {
+  width: 26px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.location-icon:hover {
+  transform: scale(1.1);
+}
+
+.weather-main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.description {
+  text-transform: capitalize;
+  font-size: 1.2rem;
+  opacity: 0.8;
+}
+
+/* Update existing styles for better spacing */
+.weather-container {
+  max-width: 600px; /* Increased from 500px */
+  /* ... keep other styles ... */
+}
+
+.weather-icon {
+  width: 150px; /* Increased from 120px */
+  /* ... keep other styles ... */
+}
